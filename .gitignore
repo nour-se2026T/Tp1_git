@@ -1,0 +1,28 @@
+# Temporary files
+*.tmp
+*.log
+
+# Python cache
+pycache/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+build/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
